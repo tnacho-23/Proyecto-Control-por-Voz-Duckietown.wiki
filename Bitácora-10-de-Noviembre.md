@@ -4,3 +4,4 @@
 * Fusionar código con simulador (lograr que el simulador devuelva los comandos recibidos)
 * Duckiebot avance un poco 
 * DEFINIR COMANDOS
+* avanza hasta que se detiene
