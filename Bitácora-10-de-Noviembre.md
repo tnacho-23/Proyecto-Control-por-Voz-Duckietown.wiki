@@ -10,5 +10,6 @@
   4. Frena: El duckiebot disminuye su velocidad
   5. Izquierda: El duckiebot gira 90° hacia la izquierda
   6. Derecha: El duckiebot gira 90° hacia la derecha
-  7. Atrás/Reversa: El duckiebot avanza hacia atrás
+  7. Media Vuelta: El duckiebot gira en 180°
+  8. Atrás/Reversa: El duckiebot avanza hacia atrás
 * avanza hasta que se detiene
