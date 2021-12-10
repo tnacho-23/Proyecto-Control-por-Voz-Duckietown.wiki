@@ -1,0 +1,1 @@
+El proyecto logró funcionar en los duckiebots pese a los contratiempos.
